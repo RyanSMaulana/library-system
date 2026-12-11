@@ -22,6 +22,11 @@
             <a href="/books">Books</a>
             <a href="/categories">Categories</a>
             <a href="/members">Members</a>
+            <a href="/borrowings">Peminjaman</a>
+            <a href="/borrowings/create">Tambah Peminjaman</a>
+            <a href="/members/create">Tambah Anggota</a>
+            <a href="/categories/create">Tambah Kategori</a>
+            <a href="/books/create">Tambah Buku</a>
             @can('manage-users')
             <a href="/users">
                 Kelola Pengguna
